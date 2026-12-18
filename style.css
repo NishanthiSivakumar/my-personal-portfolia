@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background:
+        radial-gradient(circle at 15% 20%, #9333ea, transparent 40%),
+        radial-gradient(circle at 85% 75%, #ec4899, transparent 40%),
+        linear-gradient(135deg, #09051e, #160b35);
+    background-attachment: fixed;
+    color: white;
+    min-height: 100vh;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 28px;
+    background: linear-gradient(135deg, #a855f7, #ec4899);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    box-shadow: 0 5px 20px #9333ea;
+}
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+}
+/* Navigation menu */
+nav a {
+    color: black;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* Home section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 400px;
+    padding: 40px;
+}
+
+/* Profile photo */
+.profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* About section spacing */
+#about {
+    margin-top: 30px;
+}
+nav a {
+    color: black;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+/* Contact section */
+#contact {
+    text-align: center;
+    padding: 60px 20px;
+    margin-top: 40px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+}
+
+#contact h2 {
+    color: white;
+    font-size: 32px;
+}
+
+#contact p {
+    color: white;
+    font-size: 18px;
+    margin: 15px;
+}
+/* Skills section */
+#skills {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#skills h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+#skills .cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#skills .cards div {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 18px 30px;
+    border-radius: 12px;
+    color: white;
+    font-weight: bold;
+}
+/* Projects section */
+#projects {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#projects h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+#projects .cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#projects .cards div {
+    background: rgba(255, 255, 255, 0.12);
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    min-width: 180px;
+    font-weight: bold;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff4fd8;
+}
+/* Footer Design */
+footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    background: rgba(0, 0, 0, 0.4);
+    color: white;
+    font-size: 16px;
+}
+
+footer p {
+    margin: 0;
+}
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+    }
+
+    .profile-img {
+        width: 130px;
+        height: 130px;
+        margin: 20px auto;
+    }
+
+    #skills .cards,
+    #projects .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #contact {
+        padding: 30px 15px;
+    }
+}
